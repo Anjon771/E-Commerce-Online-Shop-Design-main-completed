@@ -1,240 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="author" content="Malgorzata Pick" />
-    <meta
-      name="description"
-      content="Malgorzata Pick | Web design | E-handel | E-commerce | Online shop | Online boutique | Onlinebutik"
-    />
-    <meta
-      name="keywords"
-      content="web design, webbdesign, e-commerce, e-handel, online shop, online boutique, onlinebutik, web developer, webbutvecklare, front-end developer, front-end-utvecklare, utvecklare, front-end, frontend, HTML, CSS, JavaScript, Malgorzata Pick"
-    />
-    <link href="css/styles.css" rel="stylesheet" />
-    <script src="js/main.js" defer></script>
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Quantico&family=Roboto&family=Varela+Round&display=swap"
-      rel="stylesheet"
-    />
-    <script src="https://kit.fontawesome.com/3318035e44.js"></script>
-    <link rel="icon" href="img/camera-logo-16.png" type="image/png" />
-    <title>best photo shot</title>
-  </head>
-  <body onload="displayProdIndex()">
-    <!-- Navbar -->
-    <nav class="nav-container">
-      <!-- Website nav-menu -->
-      <ul class="nav-web">
-        <li>
-          <a href="index.html" id="logo" title="Home"
-            ><img src="img/camera-logo-24.png" alt="logo"
-          /></a>
-        </li>
-        <li><a href="products.html">Cameras</a></li>
-        <li><a href="#">Lences</a></li>
-        <li><a href="#">Accesories</a></li>
-        <li><a href="#">Tripods</a></li>
-        <li><a href="#">Lighting</a></li>
-        <li><a href="#">Video</a></li>
-        <li><a href="#">Drones</a></li>
-        <li><a href="#">Brands</a></li>
-        <li><a href="#">Special</a></li>
-      </ul>
-      <!-- Mobile nav-menu -->
-      <div class="nav-mobile">
-        <a href="index.html" id="logo" title="Home"
-          ><img src="img/camera-logo-24.png" alt="logo"
-        /></a>
-        <div id="myLinks">
-          <a href="products.html">Cameras</a>
-          <a href="#">Lences</a>
-          <a href="#">Tripods</a>
-          <a href="#">Lighting</a>
-          <a href="#">Video</a>
-          <a href="#">Drones</a>
-          <a href="#">Brands</a>
-          <a href="#">Special</a>
-        </div>
-        <a href="javascript:void(0);" class="icon" onclick="hamburgerMenu()">
-          <i class="fa fa-bars"></i>
-        </a>
-      </div>
-    </nav>
-    <!-- Main -->
-    <main>
-      <!-- Header -->
-      <header class="header">
-        <h1 class="company-name">best photo shot</h1>
-        <div class="header-spans">
-          <span class="search"
-            ><i class="fas fa-search"></i
-            ><input
-              type="search"
-              id="search-input"
-              name="search"
-              placeholder="Search"
-          /></span>
-          <span class="user-wrapper">
-            <i class="fa-solid fa-heart"></i>
-            <i class="fa-solid fa-user"></i>
-            <a href="shopping-cart.html"
-              ><i class="fa-solid fa-cart-shopping" value="2"></i
-            ></a>
-          </span>
-        </div>
-      </header>
-      <!-- Hero image -->
-      <section class="hero-section">
-        <div class="hero-image">
-          <img src="img/hero_image.jpg" />
-          <div class="hero-overlay">
-            <div class="hero-content">
-              <h1 class="hero-title">NEWS</h1>
-              <button class="hero-btn">Check out</button>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- Hero image 2 -->
-      <section class="hero-section-2">
-        <div class="hero-image-2">
-          <img src="img/black-friday-concept-with-alarm-cart-space-2.jpg" />
-          <div class="hero-overlay">
-            <div class="hero-content-2">
-              <h1 class="hero-title-2">BLACK FRIDAY IS COMING!</h1>
-              <button class="hero-btn">Buy now</button>
-              <h1 class="hero-title-3">GREAT DEALS!</h1>
-              <p class="hero-desc">Priority access to Black Week</p>
-              <p class="hero-desc">for members Nov. 17 at 8 p.m.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- Products section -->
-      <section class="products-section">
-        <h1 class="title">TRENDING NOW</h1>
-        <div class="products-container" id="prod-index"></div>
-      </section>
-      <!-- Categories icons section -->
-      <section class="icons-section">
-        <h1 class="title">POPULAR CATEGORIES</h1>
-        <div class="container-icons">
-          <div class="cat-icon">
-            <img src="img/drone_96.png" class="icon-circle" />
-            <h5 class="icon-title">Drones</h5>
-          </div>
-          <div class="cat-icon">
-            <img src="img/camera_96.png" class="icon-circle" />
-            <h5 class="icon-title">Digital Cameras</h5>
-          </div>
-          <div class="cat-icon">
-            <img src="img/camera_lens_96.png" class="icon-circle" />
-            <h5 class="icon-title">Lens</h5>
-          </div>
-          <div class="cat-icon">
-            <img src="img/flash_light_96.png" class="icon-circle" />
-            <h5 class="icon-title">Flash lamps</h5>
-          </div>
-          <div class="cat-icon">
-            <img src="img/sling_bag_96.png" class="icon-circle" />
-            <h5 class="icon-title">Bags</h5>
-          </div>
-        </div>
-      </section>
-    </main>
-    <!-- Footer -->
-    <footer>
-      <div class="footer-menu">
-        <nav class="footer-nav-column">
-          <ul class="footer-nav-container">
-            <li class="li-title">SHOP</li>
-            <li><a href="#">Digital cameras</a></li>
-            <li><a href="#">Film cameras</a></li>
-            <li><a href="#">Lences</a></li>
-            <li><a href="#">Accesories</a></li>
-            <li><a href="#">Tripods</a></li>
-            <li><a href="#">Lighting</a></li>
-            <li><a href="#">Video & Drones</a></li>
-            <li><a href="#">Brands</a></li>
-            <li><a href="#">Special</a></li>
-          </ul>
-        </nav>
-        <nav class="footer-nav-column">
-          <ul class="footer-nav-container">
-            <li class="li-title">COMPANY INFO</li>
-            <li><a href="#">About us</a></li>
-            <li><a href="#">Our stores</a></li>
-            <li><a href="#">Contact Us</a></li>
-            <li><a href="#">Careers</a></li>
-            <li><a href="#">Press</a></li>
-          </ul>
-        </nav>
-        <nav class="footer-nav-column">
-          <ul class="footer-nav-container">
-            <li class="li-title">SHOPPING INFO</li>
-            <li><a href="#">Help Center</a></li>
-            <li><a href="#">Account</a></li>
-            <li><a href="#">Shipping</a></li>
-            <li><a href="#">Return Policy</a></li>
-            <li><a href="#">Privacy and Security</a></li>
-            <li><a href="#">Terms of Service</a></li>
-            <li><a href="#">Gift Cards</a></li>
-          </ul>
-        </nav>
-        <nav class="footer-nav-column subscribe">
-          <ul class="footer-nav-container">
-            <li class="li-title">SUBSCRIBE</li>
-            <p>
-              Take 5% off your first order when you sign up for our newsletter.
-            </p>
-            <span class="email"
-              ><input
-                type="email"
-                id="subscribe-input"
-                name="email"
-                placeholder="Email"
-              /><button id="subscribe-btn">Subscribe</button></span
-            >
-          </ul>
-        </nav>
-      </div>
-      <!-- Social media -->
-      <div class="social-media">
-        <a href="https://www.facebook.com/" target="_blank"
-          ><i class="fab fa-facebook-square"></i
-        ></a>
-        <a href="https://twitter.com/" target="_blank"
-          ><i class="fab fa-twitter-square"></i
-        ></a>
-        <a href="https://www.instagram.com/" target="_blank"
-          ><i class="fab fa-instagram"></i
-        ></a>
-        <a href="https://www.youtube.com/" target="_blank"
-          ><i class="fab fa-youtube-square"></i
-        ></a>
-        <a href="https://www.pinterest.com/" target="_blank"
-          ><i class="fab fa-pinterest-square"></i
-        ></a>
-      </div>
-      <div class="lang-pay">
-        <!-- Language -->
-        <div class="language">
-          <i class="fa-solid fa-globe" title="Choose language"></i>
-        </div>
-        <!-- Paying methods -->
-        <div class="paying-methods">
-          <i class="fa-brands fa-cc-visa"></i>
-          <i class="fa-brands fa-cc-mastercard"></i>
-          <i class="fa-brands fa-cc-paypal"></i>
-          <i class="fa-brands fa-cc-apple-pay"></i>
-          <p>Klarna.</p>
-        </div>
-      </div>
-      <p class="copyright">Copyright &copy; 2023 | Malgorzata Pick</p>
-    </footer>
-  </body>
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hold Still | One more, just in case</title>
+<meta name="description" content="A camera shop page where a lens opens, finds focus and clicks as you scroll.">
+<link rel="icon" href="img/orange.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Hold Still</a>
+  <nav aria-label="Main"><a href="#make">The click</a><a href="#menu">Cameras</a><a href="#about">Bad photos</a><a href="#find">Lessons</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="far"></div>
+  <h1><span><i>One more,</i></span> <span><i>just in case</i></span></h1>
+  <div class="say"><p>Eight cameras that do one thing. They do not ring, and nobody can send you work on them.</p><a class="btn" href="#menu">See the cameras</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="lens"><span><img src="img/woman.webp" alt="" width="1000" height="735"></span><svg viewBox="-300 -300 600 600"><path id="iris" fill="#1c1826" fill-rule="evenodd" d=""/><path id="fins" stroke="#4a4460" stroke-width="3" d=""/><g id="ring"><circle r="276" fill="none" stroke="#2b2539" stroke-width="46"/><circle r="276" fill="none" stroke="#5a5372" stroke-width="30" stroke-dasharray="5 9"/><path d="M0-298L12-262H-12Z" fill="#ff8a00"/></g></svg><i id="pop"></i></div></div>
+  <div><h2>One second, slowly</h2><ol id="steps">
+    <li><h3>Closed</h3><p>Dark in here. Say something funny.</p></li>
+    <li><h3>Open</h3><p>Light walks in and sits down.</p></li>
+    <li><h3>Focus</h3><p>Turn until the eyes are sharp. The rest can wait.</p></li>
+    <li><h3>Click</h3><p>Good. One more, just in case.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Eight cameras</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Keep the bad ones</h2><p class="rise">The thumb in the corner, the aunt with closed eyes, the dog leaving. In ten years those are the ones everybody asks for.</p><p class="rise">Print twenty a year. Put them where people wait, like the toilet.</p></div>
+  <div class="pic2 rise"><img src="img/grey.webp" alt="A black camera standing on grey stone" width="666" height="1000" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/strap.webp" alt="An old film camera hanging from its strap" width="667" height="1000" loading="lazy"></div>
+  <div><h2 class="rise">A walk every Saturday</h2><p class="rise">We go round the block for two hours with your new camera and look at light. Coffee after. It is free if you bring a photo you do not like.</p><p class="rise"><a class="btn" href="#menu">Choose a camera</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(33vw,528px)"><span style="--i:0">C</span><span style="--i:1">l</span><span style="--i:2">i</span><span style="--i:3">c</span><span style="--i:4">k</span></p><div class="wrap foot"><p>You blinked.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>

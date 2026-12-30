@@ -1,32 +1,20 @@
-## ✨  E-Commerce Online Shop Design ✨
-E-Commerce Online Shop Design made in HTML5 &amp; SCSS with JavaScript.
+# Hold Still
 
-https://gosiacodes.github.io/E-Commerce-Online-Shop-Design/
+a camera shop website where a lens opens, finds focus and clicks It works on phones and computers.
 
-## :pushpin: _How does the website look?_
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-Example for shop with cameras and accessories.
+## Run it
 
-For now it has index page, products page (when you click on "Cameras") and shopping cart page (when you click on shopping cart icon).
+Open `index.html` in a browser. There is nothing to install.
 
-In the future comes updates (e.g. product page).
+## Change it
 
-Website has responsive design.
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-## :pushpin: _GUI examples - web_
+This is a demo. Orders are not sent anywhere.
 
-![Example index 1](/img/Online_Shop_1.png)
+## Source
 
-![Example index 2](/img/Online_Shop_2.png)
-
-![Example index 3](/img/Online_Shop_3.png)
-
-![Example index 4](/img/Online_Shop_4.png)
-
-![Example index 5](/img/Online_Shop_5.png)
-
-## :pushpin: _GUI examples - mobile_
-
-<img src="/img/Online_Shop_6.png" width="300" height="auto" alt="Example index 6"/>
-
-<img src="/img/Online_Shop_7.png" width="300" height="auto" alt="Example index 7"/>
+https://gosiacodes.github.io/E-Commerce-Online-Shop-Design/ The page, styles and scripts were rewritten; the images come from the original.
